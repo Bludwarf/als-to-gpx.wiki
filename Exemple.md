@@ -17,4 +17,5 @@ Exemple avec j'ai 10 ans de Souchon.
 
 - On reprend le titre du morceau
 - Le tempo est une moyenne des tempos analysés par Ableton (à voir si on doit forcer l'utilisation du mode Slave, ou bien recalculer cette moyenne à partir des WarpMarkers
+- On crée une piste par défaut ? Possibilité d'avoir une piste "Master" dans GP ?
 - On crée une section à chaque marqueurs, éventuellement ajouter une initiale
