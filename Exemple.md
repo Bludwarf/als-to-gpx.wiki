@@ -26,26 +26,21 @@ Exemple avec j'ai 10 ans de Souchon.
 
 # 5. Génération des fichiers Go Play Along
 
-## Fichier XML
+Fichiers essentiels d'un export d'exemple :
 
-Exemple :
+* artworks
+* songs
+  * Alain Souchon
+  * 1. Jai 10 ans.gp
+  * 1. Jai 10 ans.wav
+* library.json
 
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<track id="1" title="Bullets from my soul" artist="Lobsters&apos;O">
-  <scoreUrl>1. Bullets from my soul.gp</scoreUrl>
-  <audioUrl>1. Bullets from my soul.mp3</audioUrl>
-  <sync>160#2018;0;0;499.49#[...]#317561;159;0;505.25</sync>
-</track>
-```
+## Fichier library.json
 
-### Encodage des données de synchro dans Go Play Along
+La propriété `syncs` contient les marqueurs de synchro avec :
 
-Liste des champs séparés par `#` :
-
-1. Nombre de mesures
-1. Marqueur de synchro : Champs séparés par `;` : 
-    1. Timecode dans l'audio en millisecondes
-    1. Numéro de mesure 0-indexée
-    1. Numéro de temps dans la mesure ? 0-indexé
-    1. Nombre inconnu entre 482.50 et 521.75
+* `t` timecode en secondes avec 3 chiffres après la virgules
+* `b` le *tick* = (numéro de mesure - 1) * `resolution`
+* `totalTime` timecode total
+* `totalTicks` durée du morceau en *ticks*
+* `resolution` nombre de *ticks* par mesure
