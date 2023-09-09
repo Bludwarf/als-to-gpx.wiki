@@ -45,7 +45,7 @@ Liste des champs séparés par `#` :
 
 1. Nombre de mesures
 1. Marqueur de synchro : Champs séparés par `;` : 
-  1. Timecode dans l'audio en millisecondes
-  1. Numéro de mesure 0-indexée
-  1. Numéro de temps dans la mesure ? 0-indexé
-  1. Nombre inconnu entre 482.50 et 521.75
+    1. Timecode dans l'audio en millisecondes
+    1. Numéro de mesure 0-indexée
+    1. Numéro de temps dans la mesure ? 0-indexé
+    1. Nombre inconnu entre 482.50 et 521.75
