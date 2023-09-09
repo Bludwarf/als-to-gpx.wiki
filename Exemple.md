@@ -44,3 +44,5 @@ La propriété `syncs` contient les marqueurs de synchro avec :
 * `totalTime` timecode total
 * `totalTicks` durée du morceau en *ticks*
 * `resolution` nombre de *ticks* par mesure
+
+Les checksums semblent être optionnelles.
