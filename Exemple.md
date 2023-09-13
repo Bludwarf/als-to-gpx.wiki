@@ -24,6 +24,11 @@ Exemple avec j'ai 10 ans de Souchon.
 
 # 4. Génération du fichier final Guitar Pro
 
+Deux modes doivent être possibles : 
+
+1. Générer à partir de zéro un nouveau fichier final
+2. Régénérer un fichier déjà existant, qui a potentiellement été modifié => il faut donc conserver les parties existantes
+
 # 5. Génération des fichiers Go Play Along
 
 Fichiers essentiels d'un export d'exemple :
